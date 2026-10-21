@@ -5,3 +5,6 @@ de test kwam uit op maar 58% daarin bleken er een paar dingen naar voren te kome
 - geen heading in een section
 - geen li in een ul
 
+- keyboard door de website heeft een paar inconsistente (verborgen nav wordt nog doorheen getabbed)
+- images en buttons hebben geen description voor screenreader
+
