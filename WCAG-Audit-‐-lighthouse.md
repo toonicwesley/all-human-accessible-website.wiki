@@ -10,4 +10,5 @@ de test kwam uit op maar 58% daarin bleken er een paar dingen naar voren te kome
 
 ## bronnen
 link: pagespeed.web.dev
+https://www.a11yproject.com/checklist/
 
