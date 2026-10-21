@@ -8,3 +8,6 @@ de test kwam uit op maar 58% daarin bleken er een paar dingen naar voren te kome
 - keyboard door de website heeft een paar inconsistente (verborgen nav wordt nog doorheen getabbed)
 - images en buttons hebben geen description voor screenreader
 
+## bronnen
+pagespeed.web.dev
+
